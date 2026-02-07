@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+  
+const items = ["biryani", "pizza"];
+let food = prompt("What do you want to eat (biryani / pizza)").toLowerCase();
+
+let type, size, flavour;
+let price = 0;
+
+if (food === "biryani") {
+  type = prompt("Chicken or Beef").toLowerCase();
+  size = prompt("Size (small / medium / large)").toLowerCase();
+  let price = 800; 
+
+let hasVipCard = prompt("Do you have a VIP card (yes / no)").toLowerCase();
+
+if (hasVipCard === "yes") {
+  price = price * 0.5; 
+}
+
+alert("Final Price: Rs " + price);
+
+  if (size === "small") price = type === "chicken" ? 250 : 300;
+  else if (size === "medium") price = type === "chicken" ? 400 : 450;
+  else if (size === "large") price = type === "chicken" ? 600 : 650;
+
+  alert(
+    `Order: ${size} ${type} biryani\nPrice: Rs ${price}`
+  )
+
+} 
+else if (food === "pizza") {
+  type = prompt("Chicken or Beef").toLowerCase();
+  size = prompt("Size (small / medium / large)").toLowerCase();
+  flavour = prompt("Flavour (Fajita / Seekh / Chicken Tikka)");
+
+  if (size === "small") price = 500;
+  else if (size === "medium") price = 800;
+  else if (size === "large") price = 1200;
+
+  alert(
+    `Order: ${size} ${type} pizza\nFlavour: ${flavour}\nPrice: Rs ${price}`
+  );
+}
+else {
+  alert("Sorry Item is not available");
+}
+
+</script>
+</html>
